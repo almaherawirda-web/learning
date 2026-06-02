@@ -8,23 +8,13 @@
 
 <template>
   <div>
-    <section>
-      <!-- manggil image linked dari /public folder -->
-      <!-- ini cocok dipake buat large/static assets yang ngga butuh optimations, contoh pdf -->
-      <img src="/images/cat.jpg" alt="">
-    </section>
+    <nav>
+      <router-link to="/">Home</router-link>
+      <router-link to="/about">About</router-link>
+    </nav>
 
-    <section>
-      <!-- manggil image linked dari /assets folder relative-->
-      <!-- ini cocok dipake buat assets kecil, contoh logo -->
-      <img src="@/assets/images/cat2.jpg" alt="">
-    </section>
+    <router-view />
 
-     <section>
-      <!-- import assets into component-->
-      <!-- ini cocok dipake buat dynamic image, contoh foto produk -->
-      <img :src="cat3" alt="">
-    </section>
 
     <!-- kalau habis import file vue jangan lupa di render gini sesuai file yang di import -->
     <Main/> 
