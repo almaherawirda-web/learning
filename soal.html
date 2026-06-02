@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ini Latihan </title>
+    <script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+</head>
+<body>
+    <div id="main">
+        <h1>Error {{kode}}</h1>
+        <p>{{text}}</p>
+        <a href="http://www.scrimba.com" target="_blank">{{home}}</a>
+    </div>
+    <script>
+        // createApp ini emang udah aturannya dari sana buat create logicnya, jadi name dari id nya mau apapun tetep pake createApp
+        const{createApp, ref} = Vue
+        createApp ({
+            setup() {
+                const kode = ref("123")
+                const text = ref("ini error massage")
+                const home = ref("back")
+                // ini buat manggil secara bersamaan
+                return {kode, text, home}
+            }
+        }).mount("#main")
+    </script>
+</body>
+</html>
